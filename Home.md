@@ -1,0 +1,2 @@
+欢迎来到 CubeDeck wiki!
+这是一个现代化Minecraft服务器管理器
